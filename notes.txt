@@ -1,0 +1,41 @@
+1) create proper directory structure
+
+realtime-flow
+        data.csv
+        linear.py
+        requirements.txt
+        .gitignore
+        .dockerignore
+
+ 2) test application locally
+
+        > python -m venv venv
+        > source venv/bin/activate
+        > python -m pip install -r requirements.txt
+        > python -m uvicorn linear:app --reload
+
+        > http://127.0.0.1:8000/docs
+
+  3) push code to "main" and "dev" branch 
+    main - for the production - EC2
+    dev - for the developers & QA Team - EC1
+
+    git init -- initilize the git 
+    git config --global user.name "Sharmistha-622". # config username
+    git config --global user.email "mazumdarsharmistha18@gmail.com" # config email
+    git add . # add all coding files 
+    git commit -m "appln ready for real time flow". # commit the data
+    git remote add origin URL 
+    git push -u origin main  # push to the main( production) branch
+
+    git switch -c dev # create and switch to dev branch 
+    git push -u origin dev # push to dev branch 
+    git branch -q # to know all the branches 
+
+    git config --list #know the global credential
+
+    
+
+
+
+
